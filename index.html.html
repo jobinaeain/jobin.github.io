@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101a24">
+<meta name="description" content="A personal website about curiosity, science, technology and continuous learning.">
+<title>About Me — Curious by Nature</title>
+<style>
+:root{--bg:#0c141d;--panel:#142331;--panel2:#192b3a;--text:#edf4f7;--muted:#a9bbc5;--accent:#8ee3cf;--line:#29404e;--warm:#f2c879}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#0c141de8;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:750;letter-spacing:.04em}.brand span{color:var(--accent)}nav .links{display:flex;gap:26px}nav a{text-decoration:none;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--accent)}
+.hero{padding:100px 0 88px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:440px;height:440px;border-radius:50%;right:-100px;top:-110px;background:radial-gradient(circle,#3a897b44,transparent 68%);pointer-events:none}
+.eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem}
+h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1.04;letter-spacing:-.055em;max-width:850px;margin:20px 0}h1 em{font-style:normal;color:var(--accent)}
+.lead{max-width:680px;color:var(--muted);font-size:1.18rem}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid var(--line)}.btn.primary{background:var(--accent);color:#10211f;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+section{padding:72px 0;border-top:1px solid var(--line)}.section-head{max-width:680px;margin-bottom:30px}h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.035em;margin:8px 0 12px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}.card .symbol{font-size:1.5rem}.card h3{margin:12px 0 6px;font-size:1.15rem}.card p{margin:0;color:var(--muted);font-size:.96rem}
+.about{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:start}.quote{background:linear-gradient(145deg,#1b3540,#142331);border:1px solid var(--line);border-radius:22px;padding:30px;font-size:1.35rem;line-height:1.45}.quote small{display:block;color:var(--accent);font-size:.8rem;margin-top:18px;letter-spacing:.1em;text-transform:uppercase}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.tag{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:#c6d6dd;font-size:.88rem}
+.path{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.path .card{min-height:160px}.number{color:var(--warm);font-size:.78rem;font-weight:800;letter-spacing:.12em}
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}.contact p{margin:8px 0 0;color:var(--muted)}
+footer{padding:28px 0;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:12px}
+@media(max-width:760px){.hero{padding:76px 0 64px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.path{grid-template-columns:1fr}.links{gap:14px!important}nav .links a{font-size:.82rem}.contact{align-items:flex-start;flex-direction:column}footer{flex-direction:column}}
+@media(max-width:430px){.wrap{width:min(100% - 28px,1100px)}nav{height:62px}.links a:nth-child(2){display:none}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#top" style="text-decoration:none">MY<span>.</span>STORY</a><div class="links"><a href="#about">About</a><a href="#interests">Interests</a><a href="#direction">What’s next</a></div></nav></header>
+<main id="top">
+<section class="hero" style="border:0"><div class="wrap">
+<div class="eyebrow">A personal introduction</div>
+<h1>Curious by nature.<br><em>Practical by design.</em></h1>
+<p class="lead">I’m someone who enjoys understanding how things work — from the science of life to the technology and systems that shape everyday life. I’m always learning, asking questions and looking for ways to turn curiosity into useful skills.</p>
+<div class="actions"><a class="btn primary" href="#about">Get to know me</a><a class="btn" href="#interests">Explore my interests</a></div>
+</div></section>
+<section id="about"><div class="wrap about">
+<div><div class="eyebrow">A little about me</div><h2>Always learning, always exploring.</h2>
+<p class="muted">My interests cross several worlds. I’m drawn to biology and biomedical science, but I’m just as interested in computing, engineering, communications and the history behind modern inventions.</p>
+<p class="muted">I like clear explanations and practical knowledge: how a technology was developed, who made it possible, how industries work, and what skills are needed to take part. I’m also interested in language, culture and ideas that help people understand one another.</p>
+<div class="tags"><span class="tag">Based in Scotland</span><span class="tag">Science-minded</span><span class="tag">Technology curious</span><span class="tag">Lifelong learner</span></div>
+</div>
+<aside class="quote">“The more I learn, the more connections I start to see — between science, technology, people and the world around us.”<small>My outlook</small></aside>
+</div></section>
+<section id="interests"><div class="wrap"><div class="section-head"><div class="eyebrow">What keeps me curious</div><h2>Interests that connect ideas.</h2><p class="muted">A few subjects I enjoy exploring, researching and learning more about.</p></div>
+<div class="grid">
+<article class="card"><div class="symbol">🧬</div><h3>Life sciences</h3><p>Biology, biomedical science, healthcare research and the pharmaceutical industry — especially how scientific knowledge becomes real-world applications.</p></article>
+<article class="card"><div class="symbol">💻</div><h3>Technology & innovation</h3><p>Computers, internet infrastructure, electronics, AI and the intellectual property and research that help new technologies emerge.</p></article>
+<article class="card"><div class="symbol">🌍</div><h3>People, language & society</h3><p>Languages, history, culture, economics and the systems that connect communities across countries.</p></article>
+<article class="card"><div class="symbol">🔎</div><h3>How things work</h3><p>I enjoy breaking down complicated subjects — from energy and transport to business, public services and everyday machines.</p></article>
+<article class="card"><div class="symbol">📚</div><h3>Learning & education</h3><p>Exploring qualifications, courses and career pathways, and finding approachable ways to build knowledge step by step.</p></article>
+<article class="card"><div class="symbol">🛠️</div><h3>Practical problem-solving</h3><p>Comparing options, understanding specifications and making informed decisions about products, tools and projects.</p></article>
+</div></div></section>
+<section id="direction"><div class="wrap"><div class="section-head"><div class="eyebrow">Looking ahead</div><h2>Turning curiosity into a direction.</h2><p class="muted">I’m interested in developing a career connected to biology and the wider life-sciences sector, while continuing to build transferable knowledge and skills.</p></div>
+<div class="path">
+<div class="card"><div class="number">01 / EXPLORE</div><h3>Life-science opportunities</h3><p class="muted">Learning about biomedical science, laboratory work, research and pharmaceutical careers.</p></div>
+<div class="card"><div class="number">02 / BUILD</div><h3>Useful skills</h3><p class="muted">Strengthening scientific understanding, digital confidence, communication and analytical thinking.</p></div>
+<div class="card"><div class="number">03 / CONNECT</div><h3>See the bigger picture</h3><p class="muted">Understanding how research, businesses, technology and public institutions work together.</p></div>
+<div class="card"><div class="number">04 / GROW</div><h3>Keep moving forward</h3><p class="muted">Staying open to new opportunities, learning from experience and making steady progress.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">The next conversation</div><h2 style="margin-bottom:0">Good ideas start with a question.</h2><p>If you share an interest in science, technology or learning, I’m always happy to connect.</p></div><a class="btn primary" href="mailto:hello@example.com?subject=Hello">Get in touch</a></div></div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> My Story</span><span>Made with curiosity in Scotland.</span></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
